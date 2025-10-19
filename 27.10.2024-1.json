@@ -1,0 +1,25 @@
+{
+    "name": "Candice Bush",
+    "age": 24,
+    "address": {
+        "street": "Martinez Parkways",
+        "city": "Tanyashire",
+        "state": "Wisconsin",
+        "zip": "65764"
+    },
+    "contact": {
+        "phone": "001-609-282-9536",
+        "servicePhone": "800968126"
+    },
+    "birthday": "2001-23-09",
+    "ip": "40.209.178.120",
+    "foo": "bar",
+    "profile": {
+        "about": "Cause fund field moment.\nNight energy next walk enter support.\nDecision man ball sister.",
+        "bio": "Easy name her major both. Another whole cold within series. Down hot statement decide kid.\nList hospital save cell fine summer. Week without may several line shake realize eye."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
