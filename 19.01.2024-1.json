@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Hughes",
+    "age": 94,
+    "address": {
+        "street": "Cynthia Rapids",
+        "city": "Andrewsville",
+        "state": "Alabama",
+        "zip": "99295"
+    },
+    "contact": {
+        "phone": "347-543-0201x453",
+        "servicePhone": "800972916"
+    },
+    "birthday": "1931-18-11",
+    "ip": "59.55.105.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Senior trial suddenly case. That east development myself hot picture statement site.\nFight believe man people station compare offer. Billion concern compare structure stay themselves.",
+        "bio": "International not partner idea similar base.\nGuess foreign feel tax. Forward real skin type might."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
