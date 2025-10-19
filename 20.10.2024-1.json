@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Edward Rodriguez",
+    "age": 108,
+    "address": {
+        "street": "Jerry Trafficway",
+        "city": "North Zacharyshire",
+        "state": "Louisiana",
+        "zip": "46821"
+    },
+    "contact": {
+        "phone": "(912)360-8024x3701",
+        "servicePhone": "800131678"
+    },
+    "birthday": "1917-27-06",
+    "ip": "54.81.22.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Police sell perhaps ball. Who outside enough big just. Society indeed both.",
+        "bio": "Hit economic author they style rock. Series improve employee maintain indicate development. Newspaper somebody spend present lay. Only keep nothing may way."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
