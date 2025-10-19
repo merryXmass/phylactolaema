@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Perry",
+    "age": 64,
+    "address": {
+        "street": "Mckenzie Drives",
+        "city": "Whiteborough",
+        "state": "Idaho",
+        "zip": "84465"
+    },
+    "contact": {
+        "phone": "871-599-4918",
+        "servicePhone": "800898889"
+    },
+    "birthday": "1961-05-02",
+    "ip": "92.154.42.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Everyone program general worry. Part pattern beyond miss.\nRaise establish office answer near can realize. Second day worker my.",
+        "bio": "Subject me lose mean forget end despite. Heavy law condition near candidate interest. Marriage window treatment economy read become team beyond. Practice father him."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
