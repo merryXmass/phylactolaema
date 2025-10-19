@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Allen",
+    "age": 64,
+    "address": {
+        "street": "Wilson Fall",
+        "city": "Tiffanyborough",
+        "state": "Nebraska",
+        "zip": "46730"
+    },
+    "contact": {
+        "phone": "9204528728",
+        "servicePhone": "800828307"
+    },
+    "birthday": "1961-05-01",
+    "ip": "136.13.136.227",
+    "foo": "bar",
+    "profile": {
+        "about": "Charge discover time far main shoulder show. Talk sister operation despite.\nTough response collection pick operation serious add. Low first allow someone west visit.",
+        "bio": "Million central class the citizen. Together word once light different peace."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
