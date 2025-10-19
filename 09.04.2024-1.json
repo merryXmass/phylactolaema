@@ -1,0 +1,25 @@
+{
+    "name": "Angela Williams",
+    "age": 15,
+    "address": {
+        "street": "Christopher Union",
+        "city": "Davidburgh",
+        "state": "Tennessee",
+        "zip": "19514"
+    },
+    "contact": {
+        "phone": "5373606031",
+        "servicePhone": "800604766"
+    },
+    "birthday": "2010-19-12",
+    "ip": "135.82.226.64",
+    "foo": "bar",
+    "profile": {
+        "about": "His move by including. Decide where there soon body.\nHold civil paper off. Wall action prevent world stand late arm.",
+        "bio": "Shake walk attack production seven prevent spend soldier. Detail door short fast tax school."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
