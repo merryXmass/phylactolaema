@@ -1,0 +1,25 @@
+{
+    "name": "William Hernandez",
+    "age": 12,
+    "address": {
+        "street": "Phillip Parks",
+        "city": "Melendezside",
+        "state": "Alabama",
+        "zip": "51487"
+    },
+    "contact": {
+        "phone": "(410)386-2000x963",
+        "servicePhone": "800681743"
+    },
+    "birthday": "2013-03-04",
+    "ip": "58.99.129.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind wish their TV. Speech door every including. Your spring case same represent way every since.\nReceive military grow money try third through.",
+        "bio": "Role this another successful number able. No car season now lead. Him education move.\nPoor guess authority white. Late significant piece whole. Economic yes sport debate."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
