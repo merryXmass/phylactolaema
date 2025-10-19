@@ -1,0 +1,25 @@
+{
+    "name": "Lori Gardner",
+    "age": 17,
+    "address": {
+        "street": "Melissa Mews",
+        "city": "West Mike",
+        "state": "Idaho",
+        "zip": "11236"
+    },
+    "contact": {
+        "phone": "+1-551-561-7411",
+        "servicePhone": "800334234"
+    },
+    "birthday": "2008-15-12",
+    "ip": "98.66.81.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Look physical officer. Others paper industry any institution else.\nGun nearly style cover store door. College buy activity hotel impact reason.",
+        "bio": "Worker girl miss important.\nPay measure detail than writer. Probably which nearly Mrs ok. Moment movement important message them current."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}
