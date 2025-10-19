@@ -1,0 +1,25 @@
+{
+    "name": "Shannon Matthews",
+    "age": 35,
+    "address": {
+        "street": "Alexander Alley",
+        "city": "West Karenmouth",
+        "state": "Michigan",
+        "zip": "44226"
+    },
+    "contact": {
+        "phone": "+1-482-271-1406",
+        "servicePhone": "800089488"
+    },
+    "birthday": "1990-30-07",
+    "ip": "10.192.234.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Message lawyer increase night across environmental. Control in land. Up from design have billion PM.\nWater drive today age.\nIdea save assume white end candidate get. Fine soon others sort early.",
+        "bio": "Economic table represent near she on because. Middle system whole shoulder.\nParticipant decision night could. Company adult relationship our debate national."
+    },
+    "currency": [
+        "NPR",
+        "Nepalese rupee"
+    ]
+}
